@@ -1,0 +1,226 @@
+/* ========= Общий фон и базовая типографика ========= */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #6a85f1 0, #4e54c8 30%, #1b1f3b 100%);
+    color: #222;
+    min-height: 100vh;
+}
+
+/* Основной блок с содержимым (Bootstrap .container) */
+.container {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 16px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+    margin-top: 32px;
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+}
+
+/* ========= Шапка сайта ========= */
+
+header {
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+header .h3,
+header h1 {
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    margin-bottom: 0;
+}
+
+.site-subtitle {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Кнопки в шапке */
+header a.btn {
+    font-size: 0.9rem;
+}
+
+/* ========= Карточки книг ========= */
+
+.card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    background: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+}
+
+/* Картинка книги */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+}
+
+/* Заголовок книги */
+.card-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* Автор и описание */
+.card .text-muted {
+    font-size: 0.9rem;
+}
+
+.card .small {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* ========= Кнопки ========= */
+
+.btn-primary {
+    background-color: #4e54c8;
+    border-color: #4e54c8;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: #3b3fb0;
+    border-color: #34379d;
+}
+
+.btn-outline-primary {
+    color: #4e54c8;
+    border-color: #4e54c8;
+}
+
+.btn-outline-primary:hover {
+    background-color: #4e54c8;
+    color: #fff;
+}
+
+.btn-outline-secondary {
+    color: #555;
+    border-color: #bbb;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #f2f2f2;
+}
+
+/* Скруглённые кнопки в шапке */
+.btn-outline-primary,
+.btn-outline-secondary {
+    border-radius: 20px;
+}
+
+/* ========= Корзина и заказ ========= */
+
+/* Карточки в корзине/оформлении */
+.cart-summary-card {
+    border-radius: 12px;
+}
+
+/* Элемент списка товара в корзине */
+.list-group-item {
+    border-color: #f1f1f1;
+    font-size: 0.95rem;
+}
+
+/* Название книги и цена в корзине */
+.cart-item-title {
+    font-weight: 500;
+}
+
+.cart-item-price {
+    font-weight: 600;
+    color: #4e54c8;
+}
+
+/* Блоки с сообщениями (например, после заказа) */
+.alert-info {
+    border-radius: 10px;
+}
+
+/* ========= Ссылки и мелкие эффекты ========= */
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ========= Адаптивность для телефонов ========= */
+
+@media (max-width: 576px) {
+    .container {
+        margin-top: 16px;
+        margin-bottom: 16px;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    header a.btn {
+        align-self: stretch;
+        text-align: center;
+    }
+}
+.site-subtitle {
+font-size: 0.85rem;
+color: #888;
+}
+
+/* Меню */
+.nav-pills .nav-link {
+border-radius: 20px;
+font-size: 0.9rem;
+}
+
+.nav-pills .nav-link.active {
+background-color: #4e54c8;
+}
+
+footer {
+font-size: 0.8rem;
+}
+/* Подзаголовок под логотипом */
+.site-subtitle {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* Меню в шапке */
+.nav-pills .nav-link {
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #4e54c8;
+}
+
+/* Легкий акцент на цене */
+.text-primary {
+    color: #4e54c8 !important;
+}
+
+/* Подвал */
+footer {
+    font-size: 0.8rem;
+}
+
